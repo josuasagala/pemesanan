@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Belanja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Keranjang Belanja</h1>
+    <a href="index.html" class="back-btn">Kembali ke Menu</a>
+
+    <div id="cartList" class="cart-container"></div>
+
+    <h2 id="totalPrice"></h2>
+    <h3>Pilih Metode Pembayaran</h3>
+<select id="paymentMethod" onchange="showPaymentDetails()">
+
+    <div id="paymentDetails" class="pay-details"></div>
+
+    <option value="COD">Bayar di Tempat (COD)</option>
+    <option value="Transfer Bank">Transfer Bank</option>
+    <option value="QRIS">QRIS</option>
+    <option value="E-Wallet">E-Wallet (Dana/OVO/Gopay)</option>
+</select>
+
+    <button id="checkoutBtn" onclick="checkout()">Checkout</button>
+
+    <script src="script.js"></script>
+    <script>
+        renderCart();
+    </script>
+</body>
+</html>

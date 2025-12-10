@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Riwayat</title>
+</head>
+<body>
+    <h1>History Transaksi</h1>
+
+    <a href="index.html">Kembali ke Menu</a><br><br>
+
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID Transaksi</th>
+                <th>Tanggal</th>
+                <th>Item</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody id="historyList"></tbody>
+    </table>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+    <script src="script.js"></script>
+    <script>
+        loadHistory();
+    </script>
+</body>
+</html>
